@@ -6,7 +6,7 @@ I build backend services with **Rust, Axum, Tokio, SQLx, and PostgreSQL**, and f
 
 [LinkedIn](https://www.linkedin.com/in/sivaji-gadidala-b712ba221/) · [Portfolio](https://sivajibuilds.netlify.app/) · [Email](mailto:sivajigsivajig703@gmail.com)
 
-## Selected projects
+##  projects
 
 | Project | What to look at |
 | :--- | :--- |
